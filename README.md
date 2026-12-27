@@ -23,7 +23,7 @@ A [PlatformStackPulse](https://github.com/PlatformStackPulse) Terraform **atom**
 
 ```hcl
 module "db_parameter_group" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-db-parameter-group-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-db-parameter-group-aws.git?ref=v1.2.0"
 
   namespace = "eg"
   stage     = "prod"
